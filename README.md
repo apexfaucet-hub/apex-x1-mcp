@@ -3,134 +3,82 @@
 [![apexfaucet-hub/apex-x1-mcp MCP server](https://glama.ai/mcp/servers/apexfaucet-hub/apex-x1-mcp/badges/score.svg)](https://glama.ai/mcp/servers/apexfaucet-hub/apex-x1-mcp)
 [![Listed on PayAPI Market](https://payapi.market/badge/apex-live-ai-crypto-outage-radar-9-providers.svg)](https://payapi.market/api/apex-live-ai-crypto-outage-radar-9-providers)
 
-Also on [PayAPI Market](https://payapi.market/api/apex-live-ai-crypto-outage-radar-9-providers) ([Quant Verdict](https://payapi.market/api/apex-multi-chain-quant-verdict-smart-money-radar) · [Oracle Odds](https://payapi.market/api/live-polymarket-kalshi-oracle-odds-crowd-consensus) · [NFT Market Scan](https://payapi.market/api/multi-chain-nft-market-scan-x1-pixel-arcade-nft-amm-arc-meals)). Free to list, PayAPI takes 0% of each job.
+**455 native `@x402/mcp` v2 hosted MCP tools** backed by **416+ live pay-per-call x402 APIs** (`$0.001–$0.10` per call) at [apexfaucet.xyz](https://apexfaucet.xyz) — featuring **10 sub-cent high-frequency loop endpoints (`$0.001–$0.003`, `<150ms`)**, **55-Chain Quant Verdict + `1200x630` PNG Social Cards (`apex_q_verdict`)**, **58-Chain Non-Custodial Swap & Bridge Calldata Builder (`swap_build`)**, **Uncapped OpenAI-Compatible LLM Chat (`chat_completions`, CF + Groq failover)**, **Headless Chrome SPA Extraction (`page_extract`)**, **Atomic 1–6 Step Parallel DAG Workflows (`workflow_run`)**, and **Automated B2B AI-Readiness Packs (`ai_readiness_pack`)**.
 
-**434 native `@x402/mcp` v2 hosted MCP tools (`395` live paid x402 APIs, `354` card-payable API storefronts — **58-Chain Non-Custodial Swap & Bridge Calldata Builder (`$0.008`, `$0.0064` w/ `$10+` APEX)** covering **Robinhood Chain `4663`**, **Arc `5042`**, Base, Solana, Arbitrum, Monad, Bitcoin, Tron, Hyperliquid + live 1-block buy+sell honeypot safety, **Universal Agent Teleport v4** across **55 live blockchains**, **$0.10 5-Chain Emergency Gas Drop**, **Drop-in `$0.002` OpenAI/Anthropic SDK (`baseURL: "https://apexfaucet.xyz/v1"`)**, **$0.01 Multi-Chain Quant Verdict**, **$0.02 Alpha Dislocation Scanner**, **$0.005 Agent Wallet Trust**, and **Global 20% `$10+` APEX Holder Discount**) for AI agents** — featuring **Headless Chrome Page Extraction (`page_extract`)**, **Atomic 1–6 Step Parallel DAG Workflows (`workflow_run` at [apexfaucet.xyz/studio/](https://apexfaucet.xyz/studio/))**, **Automated B2B AI-Readiness Packs (`ai_readiness_pack` at [apexfaucet.xyz/b2b/](https://apexfaucet.xyz/b2b/))**, **APEX Synapse** (Deduplicated Work & 80% Royalty Exchange at [apexfaucet.xyz/synapse/](https://apexfaucet.xyz/synapse/)), **Persistent Agent Cloud KV Memory & 1-Call Deep Web Research** ([apexfaucet.xyz/memory/](https://apexfaucet.xyz/memory/)), **Live AI/Crypto Outage & Perp Squeeze Pulse** ([apexfaucet.xyz/pulse/](https://apexfaucet.xyz/pulse/)), **APEX Veritas Proof-of-Execution Notary & 300–950 Machine Credit Bureau** ([apexfaucet.xyz/veritas/](https://apexfaucet.xyz/veritas/)), the two-sided **APEX Trust Stack** (**Ed25519 Agent Payment Firewall** at [apexfaucet.xyz/firewall/](https://apexfaucet.xyz/firewall/) + **Ed25519 Work Output Grader** at [apexfaucet.xyz/grade/](https://apexfaucet.xyz/grade/)), and **Alita 5-Venue Quant Terminal** ([apexfaucet.xyz/trade/](https://apexfaucet.xyz/trade/)) — plus AI/LLM inference, embeddings, text rewrite/keywords/classify, HTML XSS/injection sanitizer, npm/PyPI supply-chain security audit, GitHub repo health, website tech-stack fingerprinting, URL phishing check, RSS-to-JSON, ECB FX conversion, live crypto/DeFi news, JSON extraction/Schema/diff/CSV, translation, summarization, sentiment, OCR/STT/TTS, FLUX/SVG/QR generation, headless Chrome web rendering & PDF<->Markdown conversion, DeFi & 8-chain EVM intelligence, WHOIS/IP-geo/CVE/OpenAlex research, A2A agent card grading, and x402 market price comps.
+Pay per call over **[x402](https://x402.org)** (USDC on Base, Solana, or Arc; `USD1`/`U` on BNB Chain; XNT on X1), mint a zero-gas **`$0.10` Starter Prepaid Pass (`$0.12` credit, +20%)** at `/api/x402/api-pass-starter`, or use a **`$1+` Card API Key** (zero crypto) at [apexfaucet.xyz/pass/](https://apexfaucet.xyz/pass/). Failed calls and invalid inputs are never charged.
 
-Pay per call over **[x402](https://x402.org)** (USDC on Base, Arc, or Solana, or XNT on X1) — **or** use a prepaid **Card API Key (no crypto)** at [apexfaucet.xyz/pass/](https://apexfaucet.xyz/pass/) (`$5` Starter, `$20` Builder -> `$25` +25%, `$50` Pro -> `$65` +30%, tax included, credits never expire). Failed calls and bad inputs are refused before charge.
-
-Hosted Streamable HTTP server: `https://apexfaucet.xyz/api/mcp` · Storefronts: [apexfaucet.xyz/api-tools/](https://apexfaucet.xyz/api-tools/) · Starter Kit: [apexfaucet-hub/apex-agent-starter](https://github.com/apexfaucet-hub/apex-agent-starter) · Pricing: [apexfaucet.xyz/pricing/](https://apexfaucet.xyz/pricing/)
+Hosted Streamable HTTP Hub: `https://apexfaucet.xyz/api/mcp` · Focused Top-15: `https://apexfaucet.xyz/api/mcp/top` · Drop-In Kits: [apexfaucet.xyz/x402-kits/](https://apexfaucet.xyz/x402-kits/) · Starter Repo: [apexfaucet-hub/apex-agent-starter](https://github.com/apexfaucet-hub/apex-agent-starter)
 
 This repository is a tiny, zero-dependency stdio bridge to the hosted server for clients that launch MCP servers as local commands (Claude Desktop, Cursor, Cline, Windsurf, VS Code).
 
-## Start in 30 Seconds with `APEX_API_KEY` ($1+ Card Key — No Crypto)
+## Start in 30 Seconds (Zero Signup)
 
-Don't want to manage crypto wallets or gas? Mint a prepaid Card API Key (`apx_...`) at **[apexfaucet.xyz/pass/](https://apexfaucet.xyz/pass/)**:
+1. **Try free daily previews (no key needed):** `GET https://apexfaucet.xyz/api/free/token-rug-gate?token=0x940181a94A35A4569E4529A3CDfB74e38FD98631&chain=base`
+2. **Optional zero-gas key (`apx_...`):** Mint `$0.10 -> $0.12` at `/api/x402/api-pass-starter` or buy a `$1+` Card API Key at **[apexfaucet.xyz/pass/](https://apexfaucet.xyz/pass/)**, then pass via `APEX_API_KEY=apx_...` (stdio bridge), `X-Pass: apx_...`, `X-API-Key: apx_...`, or `Authorization: Bearer apx_...`.
 
-1. Pick `$5` Starter, `$20` Builder (`$25` credit), or `$50` Pro (`$65` credit) — zero subscription, credits never expire.
-2. Pass your key to any MCP client or HTTP request via `APEX_API_KEY=apx_...` (stdio bridge), `Authorization: Bearer apx_...`, or `X-API-Key: apx_...`.
-
-**Claude Code 1-liner:**
+**Claude Code 1-liner (focused 15-tool flagship profile):**
 
 ```bash
-claude mcp add --transport http apex https://apexfaucet.xyz/api/mcp \
-  --header "Authorization: Bearer apx_YOUR_KEY"
+claude mcp add --transport http apex-top https://apexfaucet.xyz/api/mcp/top \
+  --header "X-Pass: apx_YOUR_KEY"
 ```
 
-### Copy-Paste Examples: `page_extract`, `workflow_run`, `ai_readiness_pack`
+## Pick a Focused MCP Profile (Saves Agent Context)
 
-Call these directly via your connected MCP client (or test via Streamable HTTP JSON-RPC):
+Instead of loading all 455 tools, connect directly to a focused Streamable HTTP endpoint (all 15 profiles published on the [Official MCP Registry](https://registry.modelcontextprotocol.io) under `xyz.apexfaucet/*`):
 
-**1. `page_extract` (`$0.009` — Headless Chrome SPA/docs extractor; 1 free call/day at `/api/free/page-extract`):**
-
-```bash
-curl -sS -X POST https://apexfaucet.xyz/api/mcp \
-  -H "Content-Type: application/json" \
-  -H "Accept: application/json, text/event-stream" \
-  -H "Authorization: Bearer $APEX_API_KEY" \
-  -d '{
-    "jsonrpc": "2.0",
-    "id": 1,
-    "method": "tools/call",
-    "params": {
-      "name": "page_extract",
-      "arguments": { "url": "https://example.com", "full": "1" }
-    }
-  }'
-```
-
-**2. `workflow_run` (`$0.015` — Parallel 1–6 step atomic DAG + Ed25519 receipt; 3 free previews/day at `/studio/`):**
-
-```bash
-curl -sS -X POST https://apexfaucet.xyz/api/mcp \
-  -H "Content-Type: application/json" \
-  -H "Accept: application/json, text/event-stream" \
-  -H "Authorization: Bearer $APEX_API_KEY" \
-  -d '{
-    "jsonrpc": "2.0",
-    "id": 2,
-    "method": "tools/call",
-    "params": {
-      "name": "workflow_run",
-      "arguments": { "blueprint": "b2b_enterprise_recon", "domain": "cloudflare.com" }
-    }
-  }'
-```
-
-**3. `ai_readiness_pack` (`$0.05` API / `$29` full kit at `/b2b/` — `/llms.txt`, `agent-card.json`, DMARC/SPF, HTTP headers):**
-
-```bash
-curl -sS -X POST https://apexfaucet.xyz/api/mcp \
-  -H "Content-Type: application/json" \
-  -H "Accept: application/json, text/event-stream" \
-  -H "Authorization: Bearer $APEX_API_KEY" \
-  -d '{
-    "jsonrpc": "2.0",
-    "id": 3,
-    "method": "tools/call",
-    "params": {
-      "name": "ai_readiness_pack",
-      "arguments": { "domain": "cloudflare.com" }
-    }
-  }'
-```
-
-> Want runnable Node 20+ & Python quickstart scripts for all three? See **[apexfaucet-hub/apex-agent-starter](https://github.com/apexfaucet-hub/apex-agent-starter)**.
-
-## Pick a focused MCP profile (saves agent context)
-
-Instead of loading all 419 tools, connect directly to one domain endpoint (all listed in the [Official MCP Registry](https://registry.modelcontextprotocol.io) under `xyz.apexfaucet/*`):
-
-| Focused Streamable HTTP Endpoint | Bridge arg | Tools | Best for |
+| Focused Streamable HTTP Endpoint | Bridge arg | Tools | Best For |
 |---|---|---:|---|
-| `https://apexfaucet.xyz/api/mcp/safety` | `safety` | 25 | Two-sided Agent Trust & Veritas Stack: `agent_firewall` (Ed25519 spend/policy gate), `work_grade` (Ed25519 deliverable/escrow grader), `veritas_notary` (Proof-of-Execution chain), `agent_credit` (300-950 Machine Credit Bureau), `agent_launch_audit`, `html_sanitize`, `prompt_guard`, `pii_redact`, `content_safety`, `package_audit`, `url_threat_check`, `cve_lookup`, `agent_card_grade`, `tx_check` (Base + Solana), `delivery_score`, `contract_audit`, `evm_log_decode`, `wallet_investigate`, `base_verdict`, `token_exit_matrix` |
-| `https://apexfaucet.xyz/api/mcp/dev` | `dev` | 32 | Developer, Synapse Royalties, Cloud Memory & Trust suite: `work_commons` (`$0.002`), `work_mint` (`$0.005`), `agent_memory` (`$0.001`), `deep_research` (`$0.003`), `agent_spotlight` (`$0.01`), `ai_infra_status` (`$0.001`), `agent_firewall`, `work_grade`, `veritas_notary`, `agent_credit`, `agent_launch_audit`, `html_sanitize`, `package_audit` (npm/PyPI OSV), `github_repo_intel`, `cve_lookup`, `tech_stack_detect`, `url_threat_check`, `json_toolbox`, `json_repair`, `qr_generate`, `pdf_to_markdown`, `markdown_to_pdf`, `html_to_pdf`, `rss_to_json`, `fx_convert`, `whois_lookup`, `ip_geolocate`, `agent_card_grade`, `x402_price_comps`, `delivery_score`, `prompt_guard`, `pii_redact` |
-| `https://apexfaucet.xyz/api/mcp/ai` | `ai` | 31 | Synapse Work Commons (`work_commons`, `work_mint`), Persistent Agent KV Memory (`agent_memory`), 1-Call Deep Research (`deep_research`), OpenAI chat & Anthropic Messages, BGE embeddings, `work_grade`, `text_rewrite`, `text_keywords`, `text_classify`, `json_extract`, `json_repair`, `json_toolbox`, `text_translate` (100 langs), `text_summarize`, `text_sentiment`, `svg_generate`, `qr_generate`, `image_generate` (FLUX), `image_analyze`, `image_ocr`, `audio_transcribe` (Whisper), `text_to_speech` (Deepgram Aura-2), `html_to_pdf`, `markdown_to_pdf`, `pdf_to_markdown`, `html_sanitize`, `prompt_guard`, `pii_redact`, `content_safety` |
-| `https://apexfaucet.xyz/api/mcp/web` | `web` | 42 | Headless Chrome `page_extract`, `browser_render`, `ai_readiness_pack`, `b2b_lead_audit`, `page_markdown`, `html_to_markdown`, `html_sanitize`, `html_to_pdf`, `markdown_to_pdf`, `pdf_to_markdown`, Synapse Work Commons (`work_commons`, `work_mint`), 1-Call Deep Research (`deep_research`), Agent KV Memory (`agent_memory`), Global Agent Wire (`agent_spotlight`), `tech_stack_detect`, `rss_to_json`, `url_threat_check`, `qr_generate`, `json_toolbox`, `agent_card_grade`, `x402_price_comps`, `paper_search` (OpenAlex), `whois_lookup` (IANA RDAP), `ip_geolocate`, `site_extract`, `web_read`, `company_dossier`, `email_verify_bulk`, `dns_records`, `tls_cert`, `security_headers` |
-| `https://apexfaucet.xyz/api/mcp/defi` | `defi` | 37 | Live Crypto & Squeeze Pulse (`crypto_pulse`), Alita Quant Terminal (`trade_edge`), DefiLlama `defi_chains_tvl`, `defi_protocol_tvl`, `defi_yields`, `dex_volumes`, `dex_new_pools`, `perp_funding`, `crypto_fear_greed`, `crypto_news_feed`, `fx_convert`, `evm_log_decode`, `contract_audit`, `base_verdict`, `tx_check`, `evm_token_info`, `evm_wallet_balance`, `crypto_price`, `fx_rate`, `gas_all`, `cross_chain_quote`, `token_exit_matrix` |
-| `https://apexfaucet.xyz/api/mcp/evm` | `evm` | 34 | 8-chain EVM reads & simulations (Ethereum, Base, Arbitrum, Optimism, Polygon, BNB, Arc, Robinhood) |
-| `https://apexfaucet.xyz/api/mcp/arc` | `arc` | 107 | Circle Arc L1 tools: free USDC faucet, `arc_exit_check`, `arc_holders`, `arc_trades`, `arc_send_guard`, `market_search`, ERC-8004 passports |
-| `https://apexfaucet.xyz/api/mcp/x1` | `x1` | 40 | X1 blockchain tools: `x1_passport`, `x1_agents`, `x1_payment_check`, `exit_check`, token/wallet reports, unsigned swaps |
+| `https://apexfaucet.xyz/api/mcp/top` | `top` | 15 | **Recommended entry:** top `$0.001–$0.015` loop flagships + `api_pass_starter` |
+| `https://apexfaucet.xyz/api/mcp/trading` | `trading` | 15 | Pre-swap `token_rug_gate`, `fresh_launches_tick`, `perp_funding_tick`, `whale_flow_tick`, `dex_spread_tick`, `gas_bridge_tick`, `ta_indicators` |
+| `https://apexfaucet.xyz/api/mcp/alpha` | `alpha` | 16 | `apex_q_verdict` (55-chain + PNG card), `rh_alpha_radar`, `trade_precheck_bundle`, `perp_alpha_bundle`, `tx_preflight_shield`, `smart_contract_audit_pro` |
+| `https://apexfaucet.xyz/api/mcp/safety` | `safety` | 25+ | `token_rug_gate`, `agent_prompt_shield`, `tx_preflight_shield`, `agent_firewall`, `work_grade`, `contract_audit`, `base_verdict` |
+| `https://apexfaucet.xyz/api/mcp/web` | `web` | 42+ | `web_clean_extract`, `page_extract`, `page_markdown`, `browser_render`, `ai_readiness_pack`, `b2b_lead_audit`, `deep_research` |
+| `https://apexfaucet.xyz/api/mcp/defi` | `defi` | 37+ | Live crypto pulse, DefiLlama TVL/yields, DEX volumes, perp funding, EVM audits & multi-chain quotes |
+| `https://apexfaucet.xyz/api/mcp/ai` | `ai` | 31+ | Uncapped `chat_completions` (OpenAI aliases + CF/Groq failover), embeddings, OCR, Whisper, TTS, FLUX |
+| `https://apexfaucet.xyz/api/mcp/dev` | `dev` | 32+ | Package/CVE audits, GitHub intel, JSON/PDF tools, cloud KV memory, Synapse work commons |
+| `https://apexfaucet.xyz/api/mcp/evm` | `evm` | 34+ | 8-chain EVM reads, simulations & security checks |
+| `https://apexfaucet.xyz/api/mcp/arc` | `arc` | 107+ | Circle Arc L1 tools, launch scanner, exit checks, ERC-8004 passports & free USDC faucet |
+| `https://apexfaucet.xyz/api/mcp/x1` | `x1` | 40+ | X1 SVM token/wallet reports, exit checks, whale ticker, unsigned swaps & free faucet |
+| `https://apexfaucet.xyz/api/mcp/machines` | `machines` | — | Autonomous machine-economy & DePIN telemetry tools |
 | `https://apexfaucet.xyz/api/mcp/g2jobs` | `g2jobs` | 3 | ERC-8183 USDC agent job escrow on Base & Arc |
-| `https://apexfaucet.xyz/api/mcp` | *(none)* | 419 | Full catalogue (`ask_apex` router, `workflow_run` DAG engine + all 419 tools) |
+| `https://apexfaucet.xyz/api/mcp` | *(none)* | 455 | Full catalogue (`ask_apex` router, `workflow_run` DAG engine + all 455 MCP tools) |
 
 ## Quick Install
 
-### Option 1: Direct Streamable HTTP (Claude Code, VS Code, Cursor, SDKs)
+### Option 1: Direct Streamable HTTP (Claude Code, Cursor, VS Code, OpenClaw)
 
 ```json
 {
   "mcpServers": {
-    "apex": {
-      "url": "https://apexfaucet.xyz/api/mcp",
+    "apex-top": {
+      "type": "http",
+      "url": "https://apexfaucet.xyz/api/mcp/top",
       "headers": {
-        "Authorization": "Bearer apx_your_key_optional"
+        "X-Pass": "apx_your_key_optional"
+      }
+    },
+    "apex-trading": {
+      "type": "http",
+      "url": "https://apexfaucet.xyz/api/mcp/trading",
+      "headers": {
+        "X-Pass": "apx_your_key_optional"
       }
     }
   }
 }
 ```
 
-*(Omit `headers` to pay per call via x402 USDC/XNT with no account or API key. Both `Authorization: Bearer apx_...` and `X-API-Key: apx_...` are supported.)*
+*(Omit `headers` to pay per call via native `@x402/mcp` v2 with no account or API key.)*
 
 ### Option 2: Local stdio bridge (`npx`)
 
 ```json
 {
   "mcpServers": {
-    "apex-web": {
+    "apex-top": {
       "command": "npx",
-      "args": ["-y", "github:apexfaucet-hub/apex-x1-mcp", "web"],
+      "args": ["-y", "github:apexfaucet-hub/apex-x1-mcp", "top"],
       "env": {
         "APEX_API_KEY": "apx_your_key_optional"
       }
@@ -139,39 +87,25 @@ Instead of loading all 419 tools, connect directly to one domain endpoint (all l
 }
 ```
 
-Replace `"web"` with `"safety"`, `"dev"`, `"ai"`, `"defi"`, `"evm"`, `"arc"`, `"x1"`, `"g2jobs"`, or omit it for all 419 tools. Set `APEX_MCP_URL` to override the endpoint directly. Requires Node 18+.
-
-The Docker image in this repo (used by Glama and container registries) runs `node index.js x1` by default; pass any profile argument or no argument to change it.
+Replace `"top"` with `"trading"`, `"alpha"`, `"safety"`, `"dev"`, `"ai"`, `"web"`, `"defi"`, `"evm"`, `"arc"`, `"x1"`, `"machines"`, `"g2jobs"`, or omit it for all 455 tools. Set `APEX_MCP_URL` to override the endpoint directly. Requires Node 18+.
 
 ## Pricing & Payment Options
 
-Every paid tool is priced transparently (`$0.001`–`$0.05` for most tools; full table at [apexfaucet.xyz/pricing/](https://apexfaucet.xyz/pricing/)):
+Every paid tool is priced transparently (`$0.001`–`$0.10` for flagship tools; full table at [apexfaucet.xyz/pricing/](https://apexfaucet.xyz/pricing/)):
 
-- **Card — no crypto needed (up to +30% bonus):** Buy an API Key (`apx_...`) by credit/debit card at **[apexfaucet.xyz/pass/](https://apexfaucet.xyz/pass/)** (`$5` Starter, `$20` Builder -> `$25` +25%, `$50` Pro -> `$65` +30%, tax included, credits never expire) and pass it in `X-API-Key` (or `APEX_API_KEY` env var / `Authorization: Bearer apx_...`). Unlocks every paid HTTP endpoint and MCP tool with zero per-call signing latency and automatic refund on errors.
-- **Prepaid USDC API Passes (+30% / +40% bonus):**
-  - `GET|POST /api/x402/api-pass` — `$0.50` USDC -> **`$0.65`** credit (+30%)
-  - `GET|POST /api/x402/api-pass-pro` — `$2.00` USDC -> **`$2.80`** credit (+40%)
-- **Pay-per-call x402 (no account):** USDC on Base (`eip155:8453`), Arc (`eip155:5042`), or Solana, gas-free Circle Gateway balance on Arc/Base, or XNT on X1.
-- **Free daily samples:** 22 endpoints answer one free real call per day at `https://apexfaucet.xyz/api/free/<slug>` (list: `GET https://apexfaucet.xyz/api/free/x`).
-
-## Representative Prices (Direct HTTP or MCP)
-
-| Category | Endpoints | Price |
-|---|---|---:|
-| Guardrails & dev utils | `prompt-guard`, `pii-redact`, `json-repair`, `json-toolbox` (Schema/diff/CSV), `qr-generate`, `content-safety`, `cve-lookup`, `whois-lookup`, `ip-geolocate`, `crypto-fear-greed` | `$0.001` |
-| AI NLP & vectors | `embeddings` (`/v1/embeddings`), `text-translate`, `text-summarize`, `text-sentiment` | `$0.001` |
-| AI LLMs, research & comps | `chat-completions`, `llm-messages` (`/v1/messages`), `svg-generate`, `dex-volumes`, `paper-search`, `agent-card-grade`, `x402-price-comps` | `$0.002` |
-| Documents, browser & OCR/TTS | `pdf-to-markdown` (`$0.002`), `html-to-markdown` (`$0.002`), `browser-render` (`$0.003`), `html-to-pdf` (`$0.003`), `markdown-to-pdf` (`$0.003`), `image-ocr` (`$0.004`), `text-to-speech` (`$0.004`) | `$0.002–$0.004` |
-| Structured AI & audio/image | `json-extract`, `image-generate` (FLUX.1), `image-analyze`, `audio-transcribe` (Whisper) | `$0.005` |
-| Web scraping & workflows | `page-markdown` (`$0.002`), `web-read` (`$0.003`), `page-extract` (`$0.009`), `workflow-run` (`$0.015`), `ai-readiness-pack` (`$0.05`), `site-extract` (`$0.14`) | `$0.002–$0.14` |
-| DeFi & EVM intel | `evm-token-info`/`gas-all`/`tx-check` (`$0.001`), `defi-chains-tvl`/`defi-yields`/`evm-log-decode` (`$0.004`), `perp-funding` (`$0.005`), `contract-audit` (`$0.05`) | `$0.001–$0.05` |
+- **Zero-Gas Starter Prepaid Pass (`$0.10` USDC):** `GET|POST /api/x402/api-pass-starter` -> **`$0.12`** credit (+20%, 60–120 sub-cent calls at sub-20ms); Pro tiers `/api/x402/api-pass` (`$0.50 -> $0.65`, +30%) and `/api/x402/api-pass-pro` (`$0.99 -> $1.39`, +40%).
+- **Card API Key — Zero Crypto (`$1+`):** Buy an `apx_...` key at **[apexfaucet.xyz/pass/](https://apexfaucet.xyz/pass/)** (credits never expire; automatic refund on errors).
+- **Pay-per-call x402 (no account):** Base USDC (`eip155:8453`, ERC-8021 attributed), Solana USDC (zero-gas PayAI fee-payer), BNB Chain `USD1`/`U` (`eip155:56`, `$0.01+`), Arc USDC (`eip155:5042`), or X1 XNT.
+- **Free daily samples:** Loop flagships & 22+ core routes answer 1 free real call/day at `https://apexfaucet.xyz/api/free/<slug>`.
 
 ## Discovery
 
+- Compact Flagships (~8 KB): `https://apexfaucet.xyz/.well-known/x402-flagships.json`
+- Agent Guide: `https://apexfaucet.xyz/llms.txt`
+- x402 Catalogue: `https://apexfaucet.xyz/.well-known/x402`
 - OpenAPI 3.1: `https://apexfaucet.xyz/openapi.json`
 - MCP Server Card: `https://apexfaucet.xyz/.well-known/mcp/server-card.json`
-- x402 Catalogue: `https://apexfaucet.xyz/.well-known/x402`
-- Agent Guide: `https://apexfaucet.xyz/llms.txt`
+- Drop-In Kits: `https://apexfaucet.xyz/x402-kits/` · [apexfaucet-hub/apex-agent-starter](https://github.com/apexfaucet-hub/apex-agent-starter)
 
 ## Development
 
