@@ -3,7 +3,7 @@
 [![apexfaucet-hub/apex-x1-mcp MCP server](https://glama.ai/mcp/servers/apexfaucet-hub/apex-x1-mcp/badges/score.svg)](https://glama.ai/mcp/servers/apexfaucet-hub/apex-x1-mcp)
 [![Listed on PayAPI Market](https://payapi.market/badge/apex-live-ai-crypto-outage-radar-9-providers.svg)](https://payapi.market/api/apex-live-ai-crypto-outage-radar-9-providers)
 
-**455 native `@x402/mcp` v2 hosted MCP tools** backed by **416+ live pay-per-call x402 APIs** (`$0.001–$0.10` per call) at [apexfaucet.xyz](https://apexfaucet.xyz) — featuring **10 sub-cent high-frequency loop endpoints (`$0.001–$0.003`, `<150ms`)**, **55-Chain Quant Verdict + `1200x630` PNG Social Cards (`apex_q_verdict`)**, **58-Chain Non-Custodial Swap & Bridge Calldata Builder (`swap_build`)**, **Uncapped OpenAI-Compatible LLM Chat (`chat_completions`, CF + Groq failover)**, **Headless Chrome SPA Extraction (`page_extract`)**, **Atomic 1–6 Step Parallel DAG Workflows (`workflow_run`)**, and **Automated B2B AI-Readiness Packs (`ai_readiness_pack`)**.
+**484 native `@x402/mcp` v2 hosted MCP tools** backed by **492 live pay-per-call x402 APIs** (`$0.001–$0.10` per call) at [apexfaucet.xyz](https://apexfaucet.xyz) — featuring **10 sub-cent high-frequency loop endpoints (`$0.001–$0.003`, `<150ms`)**, **54+-chain Quant Verdict + `1200x630` PNG Social Cards (`apex_q_verdict`)**, **58-Chain Non-Custodial Swap & Bridge Calldata Builder (`swap_build`)**, **Uncapped OpenAI-Compatible LLM Chat (`chat_completions`, CF + Groq failover)**, **Headless Chrome SPA Extraction (`page_extract`)**, **Atomic 1–6 Step Parallel DAG Workflows (`workflow_run`)**, and **Automated B2B AI-Readiness Packs (`ai_readiness_pack`)**.
 
 Pay per call over **[x402](https://x402.org)** (USDC on Base, Solana, or Arc; `USD1`/`U` on BNB Chain; XNT on X1), mint a zero-gas **`$0.10` Starter Prepaid Pass (`$0.12` credit, +20%)** at `/api/x402/api-pass-starter`, or use a **`$1+` Card API Key** (zero crypto) at [apexfaucet.xyz/pass/](https://apexfaucet.xyz/pass/). Failed calls and invalid inputs are never charged.
 
@@ -25,13 +25,13 @@ claude mcp add --transport http apex-top https://apexfaucet.xyz/api/mcp/top \
 
 ## Pick a Focused MCP Profile (Saves Agent Context)
 
-Instead of loading all 455 tools, connect directly to a focused Streamable HTTP endpoint (all 15 profiles published on the [Official MCP Registry](https://registry.modelcontextprotocol.io) under `xyz.apexfaucet/*`):
+Instead of loading all 484 tools, connect directly to a focused Streamable HTTP endpoint (all 15 profiles published on the [Official MCP Registry](https://registry.modelcontextprotocol.io) under `xyz.apexfaucet/*`):
 
 | Focused Streamable HTTP Endpoint | Bridge arg | Tools | Best For |
 |---|---|---:|---|
 | `https://apexfaucet.xyz/api/mcp/top` | `top` | 15 | **Recommended entry:** top `$0.001–$0.015` loop flagships + `api_pass_starter` |
 | `https://apexfaucet.xyz/api/mcp/trading` | `trading` | 15 | Pre-swap `token_rug_gate`, `fresh_launches_tick`, `perp_funding_tick`, `whale_flow_tick`, `dex_spread_tick`, `gas_bridge_tick`, `ta_indicators` |
-| `https://apexfaucet.xyz/api/mcp/alpha` | `alpha` | 16 | `apex_q_verdict` (55-chain + PNG card), `rh_alpha_radar`, `trade_precheck_bundle`, `perp_alpha_bundle`, `tx_preflight_shield`, `smart_contract_audit_pro` |
+| `https://apexfaucet.xyz/api/mcp/alpha` | `alpha` | 16 | `apex_q_verdict` (54+-chain + PNG card), `rh_alpha_radar`, `trade_precheck_bundle`, `perp_alpha_bundle`, `tx_preflight_shield`, `smart_contract_audit_pro` |
 | `https://apexfaucet.xyz/api/mcp/safety` | `safety` | 25+ | `token_rug_gate`, `agent_prompt_shield`, `tx_preflight_shield`, `agent_firewall`, `work_grade`, `contract_audit`, `base_verdict` |
 | `https://apexfaucet.xyz/api/mcp/web` | `web` | 42+ | `web_clean_extract`, `page_extract`, `page_markdown`, `browser_render`, `ai_readiness_pack`, `b2b_lead_audit`, `deep_research` |
 | `https://apexfaucet.xyz/api/mcp/defi` | `defi` | 37+ | Live crypto pulse, DefiLlama TVL/yields, DEX volumes, perp funding, EVM audits & multi-chain quotes |
@@ -42,7 +42,7 @@ Instead of loading all 455 tools, connect directly to a focused Streamable HTTP 
 | `https://apexfaucet.xyz/api/mcp/x1` | `x1` | 40+ | X1 SVM token/wallet reports, exit checks, whale ticker, unsigned swaps & free faucet |
 | `https://apexfaucet.xyz/api/mcp/machines` | `machines` | — | Autonomous machine-economy & DePIN telemetry tools |
 | `https://apexfaucet.xyz/api/mcp/g2jobs` | `g2jobs` | 3 | ERC-8183 USDC agent job escrow on Base & Arc |
-| `https://apexfaucet.xyz/api/mcp` | *(none)* | 455 | Full catalogue (`ask_apex` router, `workflow_run` DAG engine + all 455 MCP tools) |
+| `https://apexfaucet.xyz/api/mcp` | *(none)* | 484 | Full catalogue (`ask_apex` router, `workflow_run` DAG engine + all 484 MCP tools) |
 
 ## Quick Install
 
@@ -87,7 +87,7 @@ Instead of loading all 455 tools, connect directly to a focused Streamable HTTP 
 }
 ```
 
-Replace `"top"` with `"trading"`, `"alpha"`, `"safety"`, `"dev"`, `"ai"`, `"web"`, `"defi"`, `"evm"`, `"arc"`, `"x1"`, `"machines"`, `"g2jobs"`, or omit it for all 455 tools. Set `APEX_MCP_URL` to override the endpoint directly. Requires Node 18+.
+Replace `"top"` with `"trading"`, `"alpha"`, `"safety"`, `"dev"`, `"ai"`, `"web"`, `"defi"`, `"evm"`, `"arc"`, `"x1"`, `"machines"`, `"g2jobs"`, or omit it for all 484 tools. Set `APEX_MCP_URL` to override the endpoint directly. Requires Node 18+.
 
 ## Pricing & Payment Options
 
