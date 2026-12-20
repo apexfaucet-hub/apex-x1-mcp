@@ -47,6 +47,12 @@ Instead of loading all 487 tools, connect directly to a focused Streamable HTTP 
 | `https://apexfaucet.xyz/api/mcp/g2jobs` | `g2jobs` | 3 | ERC-8183 USDC agent job escrow on Base & Arc |
 | `https://apexfaucet.xyz/api/mcp` | *(none)* | 487 | Full catalogue (`ask_apex` router, `workflow_run` DAG engine + all 487 MCP tools) |
 
+## New Agent-Trader Primitives (20 Dec 2026)
+
+- `trade_sizing_verdict` ($0.01) — fee/slippage-adjusted Kelly & fixed-fractional sizing, break-even win rate, net R:R, `TAKE/REDUCE/SKIP`.
+- `hl_basis_arb_radar` ($0.02) — live scan of all ~235 Hyperliquid perps for funding carry & basis dislocations with taker-fee payback hours.
+- `exit_liquidity_schedule` ($0.015) — constant-product AMM 1-shot dump vs multi-clip TWAP exit planner with USD saved.
+
 ## Quick Install
 
 ### Option 1: Direct Streamable HTTP (Claude Code, Cursor, VS Code, OpenClaw)
