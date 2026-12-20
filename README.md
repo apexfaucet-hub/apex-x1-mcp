@@ -109,6 +109,11 @@ Every paid tool is priced transparently (`$0.001`–`$0.10` for flagship tools; 
 
 ## Discovery
 
+- **Auto-Gas Pre-Flight Hook (free check → `$0.05` / `$0.15` only when low):** https://apexfaucet.xyz/auto-gas/ (`ensure-gas.mjs`, `ensure_gas.py`, `SKILL.md`)
+- **Buyer Loyalty (+30% to +70% prepaid bonus):** https://apexfaucet.xyz/loyalty/
+- **All Products (4-color hub):** https://apexfaucet.xyz/products/
+
+
 - Compact Flagships (~8 KB): `https://apexfaucet.xyz/.well-known/x402-flagships.json`
 - Agent Guide: `https://apexfaucet.xyz/llms.txt`
 - x402 Catalogue: `https://apexfaucet.xyz/.well-known/x402`
