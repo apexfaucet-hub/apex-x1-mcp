@@ -11,6 +11,9 @@ Hosted Streamable HTTP Hub: `https://apexfaucet.xyz/api/mcp` · Focused Top-15: 
 
 This repository is a tiny, zero-dependency stdio bridge to the hosted server for clients that launch MCP servers as local commands (Claude Desktop, Cursor, Cline, Windsurf, VS Code).
 
+
+> **New:** Zero-dependency stranded-wallet CLI & Agent Skill — **[apex-gas-rescue](https://github.com/apexfaucet-hub/apex-gas-rescue)** (`curl -sO https://apexfaucet.xyz/x402-kits/gas-rescue.mjs && node gas-rescue.mjs 0xYOUR_WALLET`) · 54+-chain Teleport **`2.5% + $0.02`** (`1.5% + $0.012` w/ rebate or credit!) · `$0.15` 8-chain Gas Drop · `$0.05` `send-gas` · **`$0.25` APEX Burn-Pass (-20%)** at [apexfaucet.xyz/pass/#apexBox](https://apexfaucet.xyz/pass/#apexBox).
+
 ## Start in 30 Seconds (Zero Signup)
 
 1. **Try free daily previews (no key needed):** `GET https://apexfaucet.xyz/api/free/token-rug-gate?token=0x940181a94A35A4569E4529A3CDfB74e38FD98631&chain=base`
