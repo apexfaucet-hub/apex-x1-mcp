@@ -130,3 +130,9 @@ npm test
 Runs `node --test` against a local mock MCP server (no network, no dependencies, passes on Node 18/20/22).
 
 MIT licensed.
+
+## APEX Clear & Public Witness (New)
+
+- **APEX Clear** ([apexfaucet.xyz/clear/](https://apexfaucet.xyz/clear/)): Neutral pre-spend shield, on-chain Base/Arc `txHash` witness verification, HTTP 502 dispute grading, and post-quantum `ML-DSA-65` Merkle flight-recorder receipts for `x402` and `MPP` agents. Free `100/mo` sandbox key, zero-dep SDK (`/clear/apex-clear.mjs`), and autonomous `$9` Base USDC checkout (`POST /api/clear/buy-pilot`).
+- **Public Witness** ([apexfaucet.xyz/proof/](https://apexfaucet.xyz/proof/)): Free forever, zero-account, zero-upload browser-local SHA-256 timestamping on Fondula v2 (`ML-DSA-65`) for humans.
+- **Dual-Protocol MPP**: `521/522` endpoints serve `WWW-Authenticate: Payment` (`evm.charge`, Base USDC) alongside `x402` — indexed on [MPPscan](https://www.mppscan.com/server/c25a742a0ad99663d609731ca4a13b71d56c58cf8f13bce747e6c1c38a2c9004).
