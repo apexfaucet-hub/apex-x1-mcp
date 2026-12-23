@@ -1,5 +1,7 @@
 # APEX MCP Server (`apex-mcp`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-apexfaucet-hub-apex-x1-mcp-a79cf996/badge.svg)](https://www.tensorblock.co/mcp/servers/github-apexfaucet-hub-apex-x1-mcp-a79cf996)
+
 [![apexfaucet-hub/apex-x1-mcp MCP server](https://glama.ai/mcp/servers/apexfaucet-hub/apex-x1-mcp/badges/score.svg)](https://glama.ai/mcp/servers/apexfaucet-hub/apex-x1-mcp)
 [![Listed on PayAPI Market](https://payapi.market/badge/apex-live-ai-crypto-outage-radar-9-providers.svg)](https://payapi.market/api/apex-live-ai-crypto-outage-radar-9-providers)
 
