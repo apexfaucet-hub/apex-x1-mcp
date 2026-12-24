@@ -1,5 +1,7 @@
 # APEX MCP Server (`apex-mcp`)
 
+**Official site:** [APEX Faucet](https://apexfaucet.xyz/) — free APEX and USDC every 8 hours on X1, Arc and Solana (no signup), plus sub-cent x402 APIs and MCP tools for AI agents.
+
 [![apexfaucet-hub/apex-x1-mcp MCP server](https://glama.ai/mcp/servers/apexfaucet-hub/apex-x1-mcp/badges/score.svg)](https://glama.ai/mcp/servers/apexfaucet-hub/apex-x1-mcp)
 [![Listed on PayAPI Market](https://payapi.market/badge/apex-live-ai-crypto-outage-radar-9-providers.svg)](https://payapi.market/api/apex-live-ai-crypto-outage-radar-9-providers)
 
