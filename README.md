@@ -5,7 +5,7 @@
 [![apexfaucet-hub/apex-x1-mcp MCP server](https://glama.ai/mcp/servers/apexfaucet-hub/apex-x1-mcp/badges/score.svg)](https://glama.ai/mcp/servers/apexfaucet-hub/apex-x1-mcp)
 [![Listed on PayAPI Market](https://payapi.market/badge/apex-live-ai-crypto-outage-radar-9-providers.svg)](https://payapi.market/api/apex-live-ai-crypto-outage-radar-9-providers)
 
-**487 native `@x402/mcp` v2 hosted MCP tools** backed by **495 live pay-per-call x402 APIs** (`$0.001–$0.10` per call) at [apexfaucet.xyz](https://apexfaucet.xyz) — featuring **10 sub-cent high-frequency loop endpoints (`$0.001–$0.003`, `<150ms`)**, **54+-chain Quant Verdict + `1200x630` PNG Social Cards (`apex_q_verdict`)**, **58-Chain Non-Custodial Swap & Bridge Calldata Builder (`swap_build`)**, **Uncapped OpenAI-Compatible LLM Chat (`chat_completions`, CF + Groq failover)**, **Headless Chrome SPA Extraction (`page_extract`)**, **Atomic 1–6 Step Parallel DAG Workflows (`workflow_run`)**, and **Automated B2B AI-Readiness Packs (`ai_readiness_pack`)**.
+**496 native `@x402/mcp` v2 hosted MCP tools** backed by **505+ live pay-per-call x402 APIs** (`$0.001–$0.25` per call) at [apexfaucet.xyz](https://apexfaucet.xyz) — featuring **10 sub-cent high-frequency loop endpoints (`$0.001–$0.003`, `<150ms`)**, **54+-chain Quant Verdict + `1200x630` PNG Social Cards (`apex_q_verdict`)**, **58-Chain Non-Custodial Swap & Bridge Calldata Builder (`swap_build`)**, **Uncapped OpenAI-Compatible LLM Chat (`chat_completions`, CF + Groq failover)**, **Headless Chrome SPA Extraction (`page_extract`)**, **Atomic 1–6 Step Parallel DAG Workflows (`workflow_run`)**, and **Automated B2B AI-Readiness Packs (`ai_readiness_pack`)**.
 
 Pay per call over **[x402](https://x402.org)** (USDC on Base, Solana, or Arc; `USD1`/`U` on BNB Chain; XNT on X1), mint a zero-gas **`$0.10` Starter Prepaid Pass (`$0.12` credit, +20%)** at `/api/x402/api-pass-starter`, or use a **`$1+` Card API Key** (zero crypto) at [apexfaucet.xyz/pass/](https://apexfaucet.xyz/pass/). Failed calls and invalid inputs are never charged.
 
@@ -48,6 +48,14 @@ Instead of loading all 487 tools, connect directly to a focused Streamable HTTP 
 | `https://apexfaucet.xyz/api/mcp/machines` | `machines` | — | Autonomous machine-economy & DePIN telemetry tools |
 | `https://apexfaucet.xyz/api/mcp/g2jobs` | `g2jobs` | 3 | ERC-8183 USDC agent job escrow on Base & Arc |
 | `https://apexfaucet.xyz/api/mcp` | *(none)* | 487 | Full catalogue (`ask_apex` router, `workflow_run` DAG engine + all 487 MCP tools) |
+
+## New High-Ticket Agent Infra & EU Dev X-Ray APIs (25 Dec 2026)
+
+- **[`/api/x402/agent-starter-kit` ($0.25)](https://apexfaucet.xyz/agent-infra/)** — **Autonomous Agent Birth Kit**: in 1 call, provision a 30-day live `@apexfaucet.xyz` email inbox with auto OTP/magic-link extraction, a 30-day public HTTPS webhook catcher, and a pre-loaded `$0.15` API Pass. *(MCP Registry: `xyz.apexfaucet/agent-infra`)*
+- **[`/api/x402/inbox-deliverability-xray` ($0.15)](https://apexfaucet.xyz/dev-xray/)** — **Live Transmitted Email Deliverability X-Ray**: send one real test email from SendGrid/Resend/Postmark/Instantly/SES to your live seed address and poll `/api/xray/report` free for SPF/DKIM/DMARC DNS, in-transit `Authentication-Results`, RFC-8058 unsubscribe, shortener/spam forensics & SHA-256 receipt. *(MCP Registry: `xyz.apexfaucet/dev-xray`)*
+- **[`/api/x402/gdpr-cookie-witness` ($0.12)](https://apexfaucet.xyz/dev-xray/)** — **EU GDPR Pre-Consent Cookie & Pricing Diff Witness**: isolated sandboxed headless Chromium loads any public URL *without clicking Accept Cookies* to capture pre-consent cookies, 16 tracker networks, CMP banners, rendered pricing, `__NEXT_DATA__` keys, historical diff & SHA-256 witness seal.
+- **[`/api/x402/eu-lead-signal` ($0.05)](https://apexfaucet.xyz/abmahnung-shield/)** — **EU Abmahnung-Shield & Clay.com Lead Signal**: checks external Google Fonts, inline trackers without CMP, German `§ 5 DDG` Impressum, live DNS SPF/DMARC & generates ready-to-merge EN/DE outreach hooks. *(MCP Registry: `xyz.apexfaucet/eu-compliance`)*
+- **[`/api/x402/arb-radar`, `/api/x402/arc-v4-arb`, `/api/x402/funding-carry` ($0.005)](https://apexfaucet.xyz/alpha/)** — Live 9-chain DEX arb radar, Arc/Robinhood UniV4 flash-arb & Hyperliquid funding-carry scanner.
 
 ## New Agent-Trader Primitives (20 Dec 2026)
 
