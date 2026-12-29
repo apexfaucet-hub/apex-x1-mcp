@@ -1,7 +1,7 @@
 {
   "name": "apex-mcp",
   "version": "1.5.0",
-  "description": "538 hosted @x402/mcp v2 tools & 987 paid x402 APIs: apex_shield ($0.005 pre-tx safety gate), apex_verdict ($0.012 split-route & VaR), apex_index ($0.002 6-chain wallet standing), whale radar, web extraction & swap calldata. Free $0.05 trial, $1 Card Key, or x402 USDC.",
+  "description": "538 hosted @x402/mcp v2 tools & 987 paid x402 APIs: apex_shield ($0.005 pre-tx safety gate), apex_verdict ($0.012 split-route & VaR), apex_index ($0.002 6-chain wallet standing), whale radar, web extraction & swap calldata. $10/mo ($12 credit) Pass, $1 Card Key, $0.005 sandbox, or x402 USDC.",
   "bin": {
     "apex-mcp": "index.js"
   },

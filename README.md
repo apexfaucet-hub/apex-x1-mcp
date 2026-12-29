@@ -10,7 +10,7 @@
 - **`apex_verdict` (`$0.012`)** — pre-trade GO/WAIT/AVOID verdict (40% cheaper than `$0.02` incumbents): exact Lagrangian `x·y=k` split routing, Black-Scholes Monte Carlo 95% VaR, live X1/HL regime & exit ladder.
 - **`apex_index` (`$0.002`) & `apex_index_batch` (`$0.005`)** — real-time 6-chain wallet standing (`2,047` verified wallets across `arc`, `base`, `celo`, `robinhood`, `solana`, `x1`) + live `apex_shield` clearance. Free explorer: [apexfaucet.xyz/apex-index/](https://apexfaucet.xyz/apex-index/).
 - **`swap_build_tx` (`$0.015`, `$0.012` w/ `$10+` APEX)** — 58-chain non-custodial swap & bridge calldata builder with 1-block honeypot simulation.
-- **Start FREE in 5 seconds:** `POST https://apexfaucet.xyz/api/pass/trial` (instant `$0.05` sandbox key, no card/wallet) or `$1` Card Key at [buy.stripe.com](https://buy.stripe.com/cNifZi03P9ca2bsgZXgIo00).
+- **Instant Card Key (no crypto needed):** `$10/mo` Monthly API Pass (`$12/mo` credit) at [apexfaucet.xyz/pass/#monthly](https://apexfaucet.xyz/pass/#monthly), `$1` Card Key at [buy.stripe.com](https://buy.stripe.com/cNifZi03P9ca2bsgZXgIo00), or `$0.005` sandbox via `POST https://apexfaucet.xyz/api/pass/trial`.
 
 Pay per call over **[x402](https://x402.org)** (USDC on Base, Solana, or Arc; `USD1`/`U` on BNB Chain; XNT on X1), mint a zero-gas **`$0.10` Starter Prepaid Pass (`$0.12` credit, +20%)** at `/api/x402/api-pass-starter`, or use a **`$1+` Card API Key** (zero crypto) at [apexfaucet.xyz/pass/](https://apexfaucet.xyz/pass/). Failed calls and invalid inputs are never charged.
 

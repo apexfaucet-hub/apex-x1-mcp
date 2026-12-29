@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "xyz.apexfaucet/apex-top",
   "title": "APEX Faucet — Top Crypto Safety, Quant & Agent Tools",
-  "description": "538 hosted @x402/mcp v2 tools (focused /api/mcp/top profile): pre-tx safety gate (apex_shield $0.005), split-route & 95% VaR verdict (apex_verdict $0.012), 6-chain wallet standing (apex_index $0.002), whale radar, web extraction & swap calldata. Free $0.05 trial key.",
+  "description": "538 hosted @x402/mcp v2 tools (focused /api/mcp/top profile): pre-tx safety gate (apex_shield $0.005), split-route & 95% VaR verdict (apex_verdict $0.012), 6-chain wallet standing (apex_index $0.002), whale radar, web extraction & swap calldata. $10/mo ($12 credit) Pass or $0.005 sandbox key.",
   "version": "1.5.0",
   "websiteUrl": "https://apexfaucet.xyz/mcp-server/",
   "repository": {
