@@ -7,7 +7,7 @@
 // API key (`APEX_API_KEY=apx_...` from https://apexfaucet.xyz/pass/ or /api/x402/api-pass, forwarded as X-API-Key).
 // One argument picks a focused profile of the same server: `top`, `trading`, `alpha`, `dev`, `ai`, `web`, `defi`, `safety`, `evm`, `arc`, `x1`, `machines`, or `g2jobs`.
 // No argument = every tool (https://apexfaucet.xyz/api/mcp). APEX_MCP_URL overrides both.
-const PROFILES = ['top', 'trading', 'alpha', 'dev', 'x1', 'arc', 'web', 'ai', 'defi', 'safety', 'evm', 'machines', 'g2jobs'];
+const PROFILES = ['top', 'agentic', 'trading', 'alpha', 'infra', 'dev', 'x1', 'arc', 'web', 'ai', 'defi', 'safety', 'evm', 'machines', 'g2jobs'];
 const PROFILE = PROFILES.includes(String(process.argv[2] || '').toLowerCase()) ? String(process.argv[2]).toLowerCase() : null;
 const ENDPOINT = process.env.APEX_MCP_URL || 'https://apexfaucet.xyz/api/mcp' + (PROFILE ? '/' + PROFILE : '');
 const RAW_KEY = String(process.env.APEX_API_KEY || process.env.APEX_PASS || '').trim();
@@ -19,7 +19,7 @@ const out = (obj) => process.stdout.write(JSON.stringify(obj) + '\n');
 async function forward(msg) {
   const id = msg && msg.method !== undefined ? msg.id : undefined; // only a request (method + id) gets an answer
   const fail = (message) => out({ jsonrpc: '2.0', id, error: { code: -32000, message } });
-  const headers = { 'content-type': 'application/json', accept: 'application/json, text/event-stream', 'user-agent': 'apex-mcp-bridge/1.3' };
+  const headers = { 'content-type': 'application/json', accept: 'application/json, text/event-stream', 'user-agent': 'apex-mcp-bridge/1.5' };
   if (session) headers['mcp-session-id'] = session;
   if (API_KEY) headers['x-api-key'] = API_KEY;
   let res, text;

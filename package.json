@@ -1,7 +1,7 @@
 {
   "name": "apex-mcp",
-  "version": "1.4.0",
-  "description": "397 hosted MCP tools: Synapse Work & 80% Royalty Exchange, Agent KV Memory, Deep Research, Live Pulse, Veritas Proof Chain, Machine Credit Bureau, Ed25519 Agent Firewall, Work Grader, AI/LLM, PDF/OCR & DeFi. Pay via x402 or Card API key.",
+  "version": "1.5.0",
+  "description": "538 hosted @x402/mcp v2 tools & 987 paid x402 APIs: apex_shield ($0.005 pre-tx safety gate), apex_verdict ($0.012 split-route & VaR), apex_index ($0.002 6-chain wallet standing), whale radar, web extraction & swap calldata. Free $0.05 trial, $1 Card Key, or x402 USDC.",
   "bin": {
     "apex-mcp": "index.js"
   },

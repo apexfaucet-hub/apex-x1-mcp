@@ -5,7 +5,12 @@
 [![apexfaucet-hub/apex-x1-mcp MCP server](https://glama.ai/mcp/servers/apexfaucet-hub/apex-x1-mcp/badges/score.svg)](https://glama.ai/mcp/servers/apexfaucet-hub/apex-x1-mcp)
 [![Listed on PayAPI Market](https://payapi.market/badge/apex-live-ai-crypto-outage-radar-9-providers.svg)](https://payapi.market/api/apex-live-ai-crypto-outage-radar-9-providers)
 
-**496 native `@x402/mcp` v2 hosted MCP tools** backed by **505+ live pay-per-call x402 APIs** (`$0.001–$0.25` per call) at [apexfaucet.xyz](https://apexfaucet.xyz) — featuring **10 sub-cent high-frequency loop endpoints (`$0.001–$0.003`, `<150ms`)**, **54+-chain Quant Verdict + `1200x630` PNG Social Cards (`apex_q_verdict`)**, **58-Chain Non-Custodial Swap & Bridge Calldata Builder (`swap_build`)**, **Uncapped OpenAI-Compatible LLM Chat (`chat_completions`, CF + Groq failover)**, **Headless Chrome SPA Extraction (`page_extract`)**, **Atomic 1–6 Step Parallel DAG Workflows (`workflow_run`)**, and **Automated B2B AI-Readiness Packs (`ai_readiness_pack`)**.
+**538 native `@x402/mcp` v2 hosted MCP tools** backed by **987 live pay-per-call x402 APIs** (`970` card-payable storefronts, `95` flagships) at [apexfaucet.xyz](https://apexfaucet.xyz) — featuring:
+- **`apex_shield` (`$0.005`)** — pre-tx ALLOW/WARN/BLOCK gate across `253K+` entities (OFAC SDN, ScamSniffer, MetaMask `125K+` phishing domains, Arc poison index, X1 cluster hubs, EIP-2612/3009 & Solana SPL delegate bypass checks). Free live scan: [apexfaucet.xyz/console/](https://apexfaucet.xyz/console/).
+- **`apex_verdict` (`$0.012`)** — pre-trade GO/WAIT/AVOID verdict (40% cheaper than `$0.02` incumbents): exact Lagrangian `x·y=k` split routing, Black-Scholes Monte Carlo 95% VaR, live X1/HL regime & exit ladder.
+- **`apex_index` (`$0.002`) & `apex_index_batch` (`$0.005`)** — real-time 6-chain wallet standing (`2,047` verified wallets across `arc`, `base`, `celo`, `robinhood`, `solana`, `x1`) + live `apex_shield` clearance. Free explorer: [apexfaucet.xyz/apex-index/](https://apexfaucet.xyz/apex-index/).
+- **`swap_build_tx` (`$0.015`, `$0.012` w/ `$10+` APEX)** — 58-chain non-custodial swap & bridge calldata builder with 1-block honeypot simulation.
+- **Start FREE in 5 seconds:** `POST https://apexfaucet.xyz/api/pass/trial` (instant `$0.05` sandbox key, no card/wallet) or `$1` Card Key at [buy.stripe.com](https://buy.stripe.com/cNifZi03P9ca2bsgZXgIo00).
 
 Pay per call over **[x402](https://x402.org)** (USDC on Base, Solana, or Arc; `USD1`/`U` on BNB Chain; XNT on X1), mint a zero-gas **`$0.10` Starter Prepaid Pass (`$0.12` credit, +20%)** at `/api/x402/api-pass-starter`, or use a **`$1+` Card API Key** (zero crypto) at [apexfaucet.xyz/pass/](https://apexfaucet.xyz/pass/). Failed calls and invalid inputs are never charged.
 
